@@ -2880,3 +2880,9 @@ footer > span:last-child {
     margin-bottom: 40px;
   }
 }
+
+
+/* Global accessibility and responsive navigation */
+:focus-visible { outline: 3px solid #b79bc8; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+@media (max-width: 760px) { .navbar { height: auto; min-height: 72px; padding: 14px 5%; flex-wrap: wrap; gap: 12px; } .nav-links { order: 3; width: 100%; justify-content: center; gap: clamp(12px, 4vw, 26px); flex-wrap: wrap; font-size: 11px; } .hero { grid-template-columns: 1fr; padding: 52px 6% 65px; gap: 42px; } .hero-note { margin-top: 32px; } .preview-area { width: 100%; } .hero-actions { flex-wrap: wrap; } }

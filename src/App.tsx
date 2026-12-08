@@ -14,6 +14,7 @@ import {
 import { motion } from 'framer-motion'
 import CustomizationStudio from './components/CustomizationStudio'
 import DiaryEditor from './components/DiaryEditor'
+import InteractiveExperiences from './components/InteractiveExperiences'
 import './index.css'
 
 const covers = [
@@ -114,12 +115,15 @@ if (collectionOpen) {
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#collection">Collection</a>
+          <a href="#mood-matcher">Mood Match</a>
+          <a href="#scratchpad">Doodle</a>
+          <a href="#shop">Shop</a>
           <a href="#about">Our Story</a>
         </div>
 
         <button
           className="bag-button"
-          aria-label="Shopping bag"
+          aria-label="Open my saved collection" title="My collection"
           onClick={() => setCollectionOpen(true)}
 
         >
@@ -360,6 +364,8 @@ if (collectionOpen) {
           Every diary begins with your story.
         </div>
       </section>
+
+      <InteractiveExperiences />
 
       {/* ABOUT */}
       <section className="bottom-section" id="about">

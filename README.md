@@ -1,179 +1,92 @@
-# CUMID — Interactive 3D Diary Customization Studio
+# CUMID Diary Studio
 
-**Design your memories. Customize your story.**
+A responsive, interactive diary experience built with React, TypeScript, Vite, CSS, and Framer Motion. CUMID lets visitors explore journal covers, personalize a diary, write in a digital journal, save designs, match a cover to their mood, doodle on a scratchpad, and try a lightweight demo shopping bag.
 
-[Live Demo](https://cumid-diary-studio.vercel.app/) · [GitHub Repository](https://github.com/ChilukalaSaiArchitha/cumid-diary-studio)
+## Live preview
 
----
+https://cumid-diary-studio.vercel.app/
 
-## Overview
+## Source code
 
-CUMID is a web-based interactive diary customization studio that allows users to design personalized digital diaries through an intuitive and visually engaging interface.
+https://github.com/SaiArchitha/cumid-diary-studio
 
-The application combines interactive 3D previews, customizable diary covers, scrapbook-style elements, and a personalized diary editing experience. Users can experiment with different visual styles, upload photographs, arrange design elements, and save their creations in a personal collection.
+## Features
 
-The project demonstrates modern frontend development practices, component-based architecture, interactive UI design, animation, and responsive web development.
+### Interactive diary cover previewer
+- Animated 3D-style cover preview with flip and rotation interactions.
+- Multiple cover colourways and collection cards.
+- Customization studio with themes, typography, foil options, layouts, text controls, image uploads, and scrapbook elements.
 
-## Key Features
+### Mood-based cover matcher
+- Choose a mood and receive a matching diary recommendation.
+- Add the recommended diary directly to the demo shopping bag.
 
-### 1. Diary Customization
-- Multiple diary cover colors and themes.
-- Customizable typography, fonts, and text alignment.
-- Multiple cover layouts and design styles.
-- Editable titles, subtitles, symbols, and decorative elements.
-- Gold, silver, and rose-gold foil styling options.
+### Doodle and scratchpad
+- Pointer-based drawing that supports mouse, stylus, and touch.
+- Custom ink colour and brush size, eraser, undo, clear, and PNG export.
+- Quick-thought text area for a short note during the session.
 
-### 2. Interactive 3D Preview
-- Dynamic 3D diary cover visualization.
-- Interactive rotation and preview controls.
-- Front and back cover inspection.
-- Smooth transitions and animated interactions.
+### Shopping and micro-interactions
+- Demo product cards with favourite toggles.
+- Persistent favourites and demo cart using browser local storage.
+- Quantity controls, item removal, subtotal calculation, and toast feedback.
+- Animated transitions and responsive drawer interactions.
 
-### 3. Scrapbook Studio
-- Upload personal photographs.
-- Add and arrange scrapbook elements.
-- Move, rotate, and customize uploaded images.
-- Create personalized scrapbook-inspired designs.
+### Diary editor and collection
+- Write and edit diary entries.
+- Save customized diary designs and revisit them in My Collection.
+- Browser-local persistence; data is not synced between devices.
 
-### 4. Diary Editor
-- Create and personalize diary pages.
-- Explore different page layouts.
-- Customize the digital writing experience.
+## Tech stack
 
-### 5. My Collection
-- Save customized diary designs.
-- View previously saved creations.
-- Manage personal diary collections.
-- Persist designs using browser LocalStorage.
+- React 19
+- TypeScript
+- Vite
+- CSS and Tailwind CSS 4 tooling
+- Framer Motion
+- Lucide React
+- Browser Canvas API
+- LocalStorage for local demo persistence
 
-### 6. Responsive User Interface
-- Responsive layouts for desktop, tablet, and mobile devices.
-- Interactive navigation and customization controls.
-- Consistent user experience across screen sizes.
+## Getting started
 
-## Technology Stack
-
-| Technology | Application |
-|---|---|
-| React | Component-based user interface |
-| TypeScript | Type-safe application development |
-| Vite | Development server and build tooling |
-| CSS | Styling and responsive layouts |
-| Tailwind CSS | Utility-first styling |
-| Framer Motion | Animations and interactive transitions |
-| Lucide React | Interface icons |
-| LocalStorage | Browser-based data persistence |
-
-## Application Structure
-
-```text
-cumid-diary-studio/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── CustomizationStudio.tsx
-│   │   ├── DiaryEditor.tsx
-│   │   ├── DiaryEditor.css
-│   │   ├── MyCollection.tsx
-│   │   └── MyCollection.css
-│   ├── App.tsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.tsx
-├── index.html
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-└── vite.config.ts
-```
-
-## Getting Started
-
-Follow these steps to run the project locally.
-
-### Prerequisites
-
-- Node.js
-- npm
-- Git
-
-### Installation
-
-**1. Clone the repository**
+Requirements: Node.js 20.19+ or 22.12+ and npm.
 
 ```bash
 git clone https://github.com/SaiArchitha/cumid-diary-studio.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
 cd cumid-diary-studio
-```
-
-**3. Install dependencies**
-
-```bash
 npm install
-```
-
-**4. Start the development server**
-
-```bash
 npm run dev
 ```
 
-**5. Open the application**
+Open the local URL printed by Vite.
 
-Visit `http://localhost:5173` in your browser.
-
-## Production Build
-
-Generate an optimized production build:
+## Production build
 
 ```bash
 npm run build
-```
-
-Preview the production build locally:
-
-```bash
 npm run preview
 ```
 
 ## Deployment
 
-CUMID is deployed using Vercel.
+The project is configured for Vercel's Vite preset. Use:
 
-**Live Application:** https://cumid-diary-studio.vercel.app/
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
 
-## Data Persistence
+## Accessibility and responsive behaviour
 
-The application currently uses browser LocalStorage to store customized diary designs and collection data.
+The interface uses semantic sections, labelled controls, pressed states for toggles, visible keyboard focus, a labelled drawing surface, live toast announcements, touch-friendly canvas pointer events, and reduced-motion CSS support. Test with keyboard navigation and a screen reader on target devices before production release.
 
-Saved data is specific to the browser and device in which it was created. The current implementation does not require a separate backend or cloud database.
+## Demo limitations
 
-## Project Objective
+This is a frontend prototype. The shopping bag is a demo interaction only: no checkout, payment, inventory, or order submission is connected. Diary designs, favourites, and cart contents are stored in the current browser's local storage and are not backed up to a server.
 
-The primary objective of CUMID is to develop an interactive and visually engaging digital diary platform that demonstrates:
+## Author
 
-- Modern React and TypeScript development.
-- Reusable component-based architecture.
-- Interactive 3D-style UI experiences.
-- Dynamic customization and state management.
-- Image upload and manipulation.
-- Responsive frontend development.
-- Browser-based data persistence.
+**Sai Architha**
 
-## Future Enhancements
-
-- Cloud-based synchronization and user accounts.
-- Export customized diaries as PDF or images.
-- Additional 3D effects and page-turn animations.
-- More templates, themes, and customization options.
-- Cross-device access to saved collections.
-
----
-
-*Developed as a creative frontend project using React, TypeScript, and modern web technologies.*
+GitHub: https://github.com/SaiArchitha
